@@ -218,16 +218,14 @@
 
       // Calendar Logic
       const disabledDates = [
-          { from: "2026-06-15", to: "2026-06-28" },
-          { from: "2026-06-30", to: "2026-07-10" },
-          { from: "2026-07-14", to: "2026-07-21" },
-          { from: "2026-08-04", to: "2026-08-15" }
+          { from: "2027-05-29", to: "2027-06-02" },
+          { from: "2027-06-12", to: "2027-06-26" }
       ];
 
       const calendar = flatpickr("#calendar-inline", {
           inline: true,
           mode: "range",
-          minDate: "today",
+          minDate: "2027-05-01",
           locale: "it",
           disable: disabledDates,
           dateFormat: "d/m/Y",
